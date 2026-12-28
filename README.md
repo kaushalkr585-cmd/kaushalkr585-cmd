@@ -7,36 +7,39 @@
   </picture>
 </p>
 
-I build Python backends for **multi-agent developer tools** and **RAG systems**.
+Hi, I'm Kaushal.
 
-## NEXARION
+I work on Python backends and AI applications, mostly around multi-agent systems, RAG, and developer tools. I built Nexarion and Ragvion to work through these areas beyond tutorials and small experiments.
 
-Nexarion analyzes GitHub repositories and reviews pull requests. Specialized agents run static checks alongside an LLM review to flag security flaws, performance regressions, code quality issues, and gaps in tests or documentation.
+## Projects
+
+### Nexarion
+
+Nexarion reviews GitHub pull requests using specialized agents. It combines static checks with LLM-based analysis to identify issues related to security, performance, code quality, testing, and documentation.
 
 The review engine maps findings to changed lines and merges duplicates across agents. For Python diffs, it can include an AST-based semantic hash in the cache key.
 
-[Source code](https://github.com/kaushalkr585-cmd/NEXARION-Multi-Agent-Code-Review-System) &nbsp;·&nbsp; [Open Nexarion ↗](https://nexarion-4yio.onrender.com/)
+[Source](https://github.com/kaushalkr585-cmd/NEXARION-Multi-Agent-Code-Review-System) · [Live](https://nexarion-4yio.onrender.com/)
 
-## RAGVION
+### Ragvion
 
-Ragvion is a multi-tenant RAG platform. Teams can ask questions across their documents and inspect the passages behind each answer.
+Ragvion lets multiple tenants upload documents, ask questions across them, and inspect the passages behind each answer.
 
-The LangGraph workflow runs dense vector search and sparse BM25 search in parallel. It combines the rankings with Reciprocal Rank Fusion, then reranks the passages with a cross-encoder.
+Its retrieval pipeline runs vector search and BM25 in parallel inside a LangGraph workflow, merges the results with Reciprocal Rank Fusion, and reranks the retrieved passages using a cross-encoder. I also benchmark fixed, recursive, semantic, and agentic chunking strategies, evaluate retrieval quality, and trace how long each stage takes.
 
-I benchmark fixed, recursive, semantic and agentic chunking strategies. Evaluation runs measure retrieval quality, and traces show how long each stage takes.
-
-[Source code](https://github.com/kaushalkr585-cmd/RAGVION-Multi-Tenant-RAG-Platform) &nbsp;·&nbsp; [Open Ragvion ↗](https://ragvion.in/)
+[Source](https://github.com/kaushalkr585-cmd/RAGVION-Multi-Tenant-RAG-Platform) · [Live](https://ragvion.in/)
 
 ## Stack
 
-**Languages** &nbsp; Python, TypeScript, JavaScript, SQL
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Backend:** FastAPI, SQLAlchemy, Pydantic
+- **AI and ML:** LangGraph, FastEmbed, NVIDIA Nemotron, Groq ([ML notebooks](https://github.com/kaushalkr585-cmd/AI-ML))
+- **Databases and search:** PostgreSQL, SQLite, Qdrant, BM25
+- **Frontend:** React, Next.js
+- **Tools:** Docker, GitHub Actions, pytest, Langfuse
 
-**Backend** &nbsp; FastAPI, SQLAlchemy, Pydantic
+## Video editing
 
-**AI / ML** &nbsp; LangGraph, FastEmbed, NVIDIA Nemotron, Groq · [ML notebooks](https://github.com/kaushalkr585-cmd/AI-ML)
+Outside software development, I also work on video editing and motion graphics. It's a different kind of problem-solving, and I enjoy both.
 
-**Databases & vector search** &nbsp; PostgreSQL, SQLite, Qdrant, BM25
-
-**Frontend** &nbsp; React, Next.js
-
-**Tools & infrastructure** &nbsp; Docker, GitHub Actions, pytest, Langfuse
+Portfolio: [editing-portfolio-client.vercel.app](https://editing-portfolio-client.vercel.app/)
