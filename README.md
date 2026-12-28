@@ -10,7 +10,7 @@
 
 <h3 align="center">Know About Me</h3>
 
-<img align="right" src="assets/brain.png" width="196" alt="Hand-drawn monochrome anatomical brain illustration" />
+<img align="left" src="assets/brain.png" width="216" alt="Hand-drawn monochrome anatomical brain illustration" />
 
 **Hi, I'm Kaushal.**
 
@@ -20,7 +20,7 @@ I've built Nexarion and Ragvion to explore these areas through actual applicatio
 
 Outside software development, I edit videos and work with motion graphics.
 
-<br clear="right" />
+<br clear="left" />
 
 ---
 
