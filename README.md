@@ -9,8 +9,6 @@
 
 I build Python backends for **multi-agent developer tools** and **RAG systems**.
 
-When a model gets an answer wrong, I read the trace before I touch the prompt. Sometimes the paragraph it needed never made it past the reranker.
-
 ## NEXARION
 
 Nexarion analyzes GitHub repositories and reviews pull requests. Specialized agents run static checks alongside an LLM review to flag security flaws, performance regressions, code quality issues, and gaps in tests or documentation.
