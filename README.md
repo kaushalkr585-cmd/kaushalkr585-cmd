@@ -54,6 +54,8 @@ Ragvion lets users upload documents and ask questions across them. Its retrieval
 
 <h3 align="center">Tools I Work With</h3>
 
+<img align="right" src="assets/vscode.png" width="196" alt="Hand-drawn monochrome VS Code illustration" />
+
 **Languages**<br />
 Python, TypeScript, JavaScript, SQL.
 
@@ -72,15 +74,21 @@ React, Next.js.
 **Tools and Infrastructure**<br />
 Docker, GitHub Actions, pytest, Langfuse.
 
+<br clear="right" />
+
 ---
 
 <h3 align="center">Outside the Terminal</h3>
+
+<img align="left" src="assets/ae.png" width="156" alt="Hand-drawn monochrome Adobe After Effects illustration" />
 
 Outside software development, I edit videos and work with motion graphics.
 
 Adobe After Effects, Adobe Premiere Pro, Adobe Photoshop.
 
 Portfolio: [editing-portfolio-client.vercel.app](https://editing-portfolio-client.vercel.app/)
+
+<br clear="left" />
 
 ---
 
