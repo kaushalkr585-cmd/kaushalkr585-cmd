@@ -155,10 +155,3 @@ Lets users upload documents and ask questions across them while inspecting the p
 
 ---
 
-## GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://trophy.ryglcloud.net/?username=kaushalkr585-cmd&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Trophies" />
-  </a>
-</p>
